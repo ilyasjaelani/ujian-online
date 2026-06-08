@@ -1,0 +1,229 @@
+{
+  "code": "PAN",
+  "name": "Pendidikan Pancasila",
+  "description": "Ujian Pendidikan Pancasila - Kelas 2 SD Semester Genap",
+  "icon": "🇮🇩",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "1. Reduce berarti....",
+      "options": [
+        {
+          "text": "menggunakan kembali barang",
+          "correct": false
+        },
+        {
+          "text": "mengurangi penggunaan barang",
+          "correct": true
+        },
+        {
+          "text": "mendaur ulang barang",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "2. Membawa botol minum sendiri ke sekolah merupakan contoh....",
+      "options": [
+        {
+          "text": "reduce",
+          "correct": true
+        },
+        {
+          "text": "recycle",
+          "correct": false
+        },
+        {
+          "text": "membuang sampah",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "3. Mengurangi penggunaan kantong plastik termasuk....",
+      "options": [
+        {
+          "text": "reduce",
+          "correct": true
+        },
+        {
+          "text": "reuse",
+          "correct": false
+        },
+        {
+          "text": "recycle",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "4. Reuse berarti....",
+      "options": [
+        {
+          "text": "mengurangi",
+          "correct": false
+        },
+        {
+          "text": "menggunakan kembali",
+          "correct": true
+        },
+        {
+          "text": "mendaur ulang",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "5. Menggunakan kertas bekas yang masih kosong merupakan contoh....",
+      "options": [
+        {
+          "text": "reuse",
+          "correct": true
+        },
+        {
+          "text": "reduce",
+          "correct": false
+        },
+        {
+          "text": "recycle",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "6. Menggunakan kembali tas belanja yang masih bagus termasuk....",
+      "options": [
+        {
+          "text": "reduce",
+          "correct": false
+        },
+        {
+          "text": "recycle",
+          "correct": false
+        },
+        {
+          "text": "reuse",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "7. Recycle berarti....",
+      "options": [
+        {
+          "text": "mendaur ulang",
+          "correct": true
+        },
+        {
+          "text": "mengurangi",
+          "correct": false
+        },
+        {
+          "text": "menggunakan kembali",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "8. Membuat pot bunga dari botol plastik bekas merupakan contoh....",
+      "options": [
+        {
+          "text": "reduce",
+          "correct": false
+        },
+        {
+          "text": "recycle",
+          "correct": true
+        },
+        {
+          "text": "reuse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "9. Membuat tempat pensil dari kaleng bekas termasuk....",
+      "options": [
+        {
+          "text": "recycle",
+          "correct": true
+        },
+        {
+          "text": "reduce",
+          "correct": false
+        },
+        {
+          "text": "membuang",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "multiple",
+      "category": "3R dan Lingkungan",
+      "text": "10. Tujuan kegiatan 3R adalah....",
+      "options": [
+        {
+          "text": "menambah sampah",
+          "correct": false
+        },
+        {
+          "text": "menjaga lingkungan",
+          "correct": true
+        },
+        {
+          "text": "mengotori lingkungan",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "essay",
+      "category": "3R dan Lingkungan",
+      "text": "41. Reduce berarti ____________________________.",
+      "correctAnswer": "mengurangi penggunaan barang"
+    },
+    {
+      "id": 42,
+      "type": "essay",
+      "category": "3R dan Lingkungan",
+      "text": "42. Reuse berarti _____________________________.",
+      "correctAnswer": "menggunakan kembali"
+    },
+    {
+      "id": 43,
+      "type": "essay",
+      "category": "3R dan Lingkungan",
+      "text": "43. Recycle berarti ___________________________.",
+      "correctAnswer": "mendaur ulang"
+    }
+  ]
+}

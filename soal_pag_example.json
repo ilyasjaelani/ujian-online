@@ -1,0 +1,229 @@
+{
+  "code": "PAG",
+  "name": "Pendidikan Agama Islam",
+  "description": "Ujian Pendidikan Agama Islam - Kelas 2 SD Semester Genap",
+  "icon": "📖",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "1. Kerja keras adalah....",
+      "options": [
+        {
+          "text": "bekerja sungguh-sungguh",
+          "correct": true
+        },
+        {
+          "text": "bermalas-malasan",
+          "correct": false
+        },
+        {
+          "text": "bermain terus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "2. Anak yang kerja keras akan....",
+      "options": [
+        {
+          "text": "mudah menyerah",
+          "correct": false
+        },
+        {
+          "text": "rajin berusaha",
+          "correct": true
+        },
+        {
+          "text": "malas belajar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "3. Contoh kerja keras di sekolah adalah....",
+      "options": [
+        {
+          "text": "rajin belajar",
+          "correct": true
+        },
+        {
+          "text": "tidur saat pelajaran",
+          "correct": false
+        },
+        {
+          "text": "tidak mengerjakan tugas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "4. Saat mendapat tugas, sikap yang benar adalah....",
+      "options": [
+        {
+          "text": "mengabaikan",
+          "correct": false
+        },
+        {
+          "text": "mengerjakan dengan sungguh-sungguh",
+          "correct": true
+        },
+        {
+          "text": "menyuruh teman",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "5. Hikmah kerja keras adalah....",
+      "options": [
+        {
+          "text": "cita-cita tercapai",
+          "correct": true
+        },
+        {
+          "text": "dijauhi teman",
+          "correct": false
+        },
+        {
+          "text": "menjadi malas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "6. Orang yang kerja keras tidak mudah....",
+      "options": [
+        {
+          "text": "semangat",
+          "correct": false
+        },
+        {
+          "text": "menyerah",
+          "correct": true
+        },
+        {
+          "text": "berhasil",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "7. Rendah hati berarti....",
+      "options": [
+        {
+          "text": "sombong",
+          "correct": false
+        },
+        {
+          "text": "merasa paling hebat",
+          "correct": false
+        },
+        {
+          "text": "tidak menyombongkan diri",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "8. Orang yang rendah hati akan....",
+      "options": [
+        {
+          "text": "disenangi teman",
+          "correct": true
+        },
+        {
+          "text": "dijauhi teman",
+          "correct": false
+        },
+        {
+          "text": "dimusuhi teman",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "9. Sikap rendah hati ditunjukkan dengan....",
+      "options": [
+        {
+          "text": "membanggakan diri",
+          "correct": false
+        },
+        {
+          "text": "menghargai orang lain",
+          "correct": true
+        },
+        {
+          "text": "mengejek teman",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "multiple",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "10. Setelah mendapat juara kelas, kita harus....",
+      "options": [
+        {
+          "text": "sombong",
+          "correct": false
+        },
+        {
+          "text": "rendah hati",
+          "correct": true
+        },
+        {
+          "text": "mengejek teman",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "essay",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "41. Kerja keras artinya bekerja dengan ____________________.",
+      "correctAnswer": "sungguh-sungguh"
+    },
+    {
+      "id": 42,
+      "type": "essay",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "42. Contoh kerja keras di sekolah adalah rajin ____________________.",
+      "correctAnswer": "belajar"
+    },
+    {
+      "id": 43,
+      "type": "essay",
+      "category": "Kerja Keras dan Rendah Hati",
+      "text": "43. Orang yang rendah hati tidak suka ____________________.",
+      "correctAnswer": "menyombongkan diri"
+    }
+  ]
+}

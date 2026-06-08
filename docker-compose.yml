@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  ujian-api:
+    build: .
+    container_name: ujian-api
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./soal_bank:/app/soal_bank
+      - ./hasil_ujian:/app/hasil_ujian
+    environment:
+      - FLASK_ENV=production
+      - FLASK_DEBUG=0
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Optional: Nginx reverse proxy
+  # nginx:
+  #   image: nginx:alpine
+  #   container_name: ujian-nginx
+  #   ports:
+  #     - "80:80"
+  #   volumes:
+  #     - ./nginx.conf:/etc/nginx/nginx.conf:ro
+  #   depends_on:
+  #     - ujian-api
+  #   restart: unless-stopped
+
+volumes:
+  soal_bank:
+  hasil_ujian:
